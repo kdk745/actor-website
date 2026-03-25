@@ -1,0 +1,101 @@
+.page-hero {
+  padding: 6rem 0 4rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.page-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 300;
+  color: var(--text);
+}
+
+.credits-group {
+  padding: 3rem 0 1rem;
+}
+
+.credits-format {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.credits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.credit-row {
+  display: grid;
+  grid-template-columns: 4rem 1fr 1fr 6rem;
+  gap: 1rem;
+  padding: 0.875rem 0;
+  border-bottom: 1px solid #181818;
+  align-items: baseline;
+  transition: background 0.15s;
+}
+
+.credit-row:hover {
+  background: var(--surface);
+  padding-left: 0.5rem;
+  margin-left: -0.5rem;
+}
+
+.credit-year {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-family: var(--font-sans);
+}
+
+.credit-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.credit-role {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.credit-type {
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.resume-cta {
+  padding: 4rem 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.resume-cta p {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .credit-row {
+    grid-template-columns: 3rem 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .credit-type {
+    display: none;
+  }
+
+  .credit-role {
+    grid-column: 2;
+    font-size: 0.8rem;
+  }
+}

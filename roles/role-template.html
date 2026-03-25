@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writer's Block — Kayne Delacruz Khoury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/nav.css">
+  <link rel="stylesheet" href="/styles/role.css">
+</head>
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="/" class="nav-logo" aria-label="Kayne Delacruz Khoury - Home">Kayne Delacruz Khoury</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">&#9776;</button>
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="/filmography.html">Filmography</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== ROLE HERO ===== -->
+    <div class="role-hero">
+      <!-- TODO: add production still image -->
+      <img
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='900'%3E%3Crect fill='%23141414' width='1600' height='900'/%3E%3C/svg%3E"
+        alt="Still from Writer's Block"
+        class="role-hero-img"
+        width="1600"
+        height="900"
+        loading="lazy"
+      >
+    </div>
+
+    <!-- ===== ROLE INTRO ===== -->
+    <section class="role-intro" aria-labelledby="role-title">
+      <div class="container">
+        <h1 id="role-title" class="role-production">Writer's Block</h1>
+        <p class="role-meta">Lead · 2023 · Film · Dir. Jacob Arango</p>
+      </div>
+    </section>
+
+    <!-- ===== ROLE DESCRIPTION ===== -->
+    <section class="role-body">
+      <div class="container">
+        <p>
+          Writer's Block is a compelling indie drama that explores the intersection of artistic ambition and personal vulnerability. The film follows a struggling author confronting both external obstacles and internal doubts as he navigates the demanding world of creative expression.
+        </p>
+        <p>
+          Playing the lead role challenged me to bring nuance and emotional complexity to a character caught between his aspirations and reality. The performance required balancing moments of intensity with quieter, introspective beats—a dynamic range that allowed me to explore the character's psychological depth across the film's narrative arc.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTION STILLS ===== -->
+    <section class="role-stills">
+      <div class="container">
+        <h2 style="font-family: var(--font-sans); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 2rem;">Production Stills</h2>
+        <div class="stills-grid">
+          <!-- TODO: add production still images -->
+          <div class="still-item">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='675'%3E%3Crect fill='%23141414' width='1200' height='675'/%3E%3C/svg%3E"
+              alt="Production still 1"
+              width="1200"
+              height="675"
+              loading="lazy"
+            >
+          </div>
+          <div class="still-item">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='675'%3E%3Crect fill='%23141414' width='1200' height='675'/%3E%3C/svg%3E"
+              alt="Production still 2"
+              width="1200"
+              height="675"
+              loading="lazy"
+            >
+          </div>
+          <div class="still-item">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='675'%3E%3Crect fill='%23141414' width='1200' height='675'/%3E%3C/svg%3E"
+              alt="Production still 3"
+              width="1200"
+              height="675"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NAVIGATION ===== -->
+    <section class="role-nav">
+      <div class="container" style="display: flex; justify-content: space-between; width: 100%; max-width: 100%; margin: 0;">
+        <a href="/filmography.html" class="back-link">← Back to Filmography</a>
+        <a href="/filmography.html" class="cta-link">More Credits →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 Kayne Delacruz Khoury. All rights reserved.</p>
+      <ul class="footer-links" role="list">
+        <!-- TODO: add real IMDb and Instagram URLs -->
+        <li><a href="#imdb" aria-label="IMDb profile">IMDb</a></li>
+        <li><a href="#instagram" aria-label="Instagram profile">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="/js/nav.js"></script>
+</body>
+</html>

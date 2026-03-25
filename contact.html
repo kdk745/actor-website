@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Kayne Delacruz Khoury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/nav.css">
+  <link rel="stylesheet" href="/styles/gallery.css">
+</head>
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="/" class="nav-logo" aria-label="Kayne Delacruz Khoury - Home">Kayne Delacruz Khoury</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">&#9776;</button>
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="/filmography.html">Filmography</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== PAGE HERO ===== -->
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Contact</h1>
+        <p style="color: var(--muted); margin-top: 1rem; max-width: 60ch;">
+          For casting inquiries, collaboration opportunities, and general outreach, reach out directly below.
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== DIRECT CONTACT BLOCK ===== -->
+    <section class="contact-block" aria-labelledby="contact-info-heading">
+      <div class="container">
+        <h2 id="contact-info-heading" class="section-label">Direct Contact</h2>
+        <div class="contact-block-inner" style="justify-content: flex-start;">
+          <div class="agent-info">
+            <p class="agent-name">Kayne Delacruz Khoury</p>
+            <p class="agent-detail">Austin, TX · Available for Film, TV, Theatre</p>
+            <p style="margin-top: 1.5rem; color: var(--muted); font-size: 0.875rem; letter-spacing: 0.1em; text-transform: uppercase;">Email</p>
+            <a href="mailto:kaynekhoury1@gmail.com" class="agent-email" style="display: block; margin-top: 0.25rem;">kaynekhoury1@gmail.com</a>
+            <p style="margin-top: 1.5rem; color: var(--muted); font-size: 0.875rem; letter-spacing: 0.1em; text-transform: uppercase;">Phone</p>
+            <a href="tel:+12108497083" class="agent-phone" style="display: block; margin-top: 0.25rem;">(210) 849-7083</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT FORM PLACEHOLDER ===== -->
+    <section class="selected-credits" aria-labelledby="form-heading">
+      <div class="container" style="max-width: 600px;">
+        <h2 id="form-heading" class="section-label">Send a Message</h2>
+        <!-- TODO: add Formspree form when ready https://formspree.io/ -->
+        <p style="color: var(--muted); margin-bottom: 2rem; line-height: 1.8;">
+          Contact form integration coming soon. In the meantime, please reach out directly via email or phone above.
+        </p>
+        <p style="color: var(--muted); font-size: 0.875rem;">
+          <em>Alternatively, connect on casting networks (IMDb, Actors Access) where you can submit breakdown requests.</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SOCIAL LINKS ===== -->
+    <section class="selected-credits" aria-labelledby="social-heading">
+      <div class="container">
+        <h2 id="social-heading" class="section-label">Connect</h2>
+        <ul class="footer-links" style="margin-bottom: 0;" role="list">
+          <!-- TODO: add real IMDb and Instagram URLs -->
+          <li><a href="#imdb" aria-label="IMDb profile">IMDb</a></li>
+          <li><a href="#instagram" aria-label="Instagram profile">Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 Kayne Delacruz Khoury. All rights reserved.</p>
+      <ul class="footer-links" role="list">
+        <!-- TODO: add real IMDb and Instagram URLs -->
+        <li><a href="#imdb" aria-label="IMDb profile">IMDb</a></li>
+        <li><a href="#instagram" aria-label="Instagram profile">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="/js/nav.js"></script>
+</body>
+</html>
